@@ -1,107 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PUBG Showcase</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="STYLE.CSS">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111315">
+  <title>PUBG Showcase | Battlegrounds</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
-
 <body>
-    <!-- navbar -->
-    <nav class="navbar navbar-expand-md bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#" aria-label="Home">
-                <img class="navbar-logo" src="logo.png" alt="Site logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
-                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-md-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#highlights">Highlights</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Menu
-                            </button>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><hr class="dropdown-divider"></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                        </li>
-                    </ul>
-                    <form class="d-flex gap-2" role="search">
-                        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
-                        <button class="btn btn-outline-secondary" type="submit" aria-label="Search">
-                            <i class="bi bi-search" aria-hidden="true"></i>
-                        </button>
-                    </form>
-            </div>
-        </div>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-mark">PUBG</div>
+    <div class="boot-label">INITIALIZING BATTLEGROUNDS</div>
+    <div class="boot-track"><span></span></div>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PUBG Showcase home">
+      <img src="assets/images/logo.png" alt="" width="48" height="48">
+      <span>SHOWCASE<small>BATTLEGROUNDS</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a class="current" href="#home">Home</a>
+      <a href="#maps">Game info</a>
+      <a href="#players">Esports</a>
+      <a href="#highlights">Highlights</a>
     </nav>
-    <!-- carousel -->
-    <div id="carouselExampleContent" class="carousel slide p-3" data-bs-ride="carousel">
-        <div class="carousel-inner rounded-5">
-            <div class="carousel-item active">
-                <div class="carousel-banner d-flex flex-column justify-content-center p-4 p-md-5 rounded-5">
-                    <h3>Build anything</h3>
-                    <p class="mb-3">Compose slides from your own markup—text, buttons, cards, or
-                        media.</p>
-                    <div><a class="btn btn-primary" href="#">Get started</a></div>
-                </div>
-            </div>
-            <div class="carousel-item">
-                <div class="carousel-banner discover-slide d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5">
-                    <h3 class="feature-heading">Discover More</h3>
-                    <p class="mb-3">Explore fresh ideas and find your next favorite from our collection.</p>
-                    <div><a class="btn btn-success" href="#">Learn more</a></div>
-                </div>
-            </div>
-            <div class="carousel-item">
-                <div class="carousel-banner d-flex flex-column justify-content-center text-end p-4 p-md-5 rounded-5">
-                    <h3>Mix and match</h3>
-                    <p class="mb-3">Combine custom content with controls, indicators, and the
-                        overlay layout.</p>
-                    <div><a class="btn btn-dark" href="#">Browse examples</a></div>
-                </div>
-            </div>
-        </div>
-        <div class="d-flex justify-content-center gap-2 mt-3">
-            <button class="btn btn-outline-dark btn-sm" type="button" data-bs-target="#carouselExampleContent"
-                data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
-                <i class="bi bi-chevron-left" aria-hidden="true"></i>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="btn btn-outline-dark btn-sm" type="button" data-bs-target="#carouselExampleContent"
-                data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
-                <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                <span class="visually-hidden">Next</span>
-            </button>
-        </div>
+    <div class="header-actions">
+      <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel" aria-label="Open search">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+      <a class="play-link" href="https://pubg.com/en/play-now" target="_blank" rel="noopener">Play now <span aria-hidden="true">↗</span></a>
     </div>
-
-    <main class="container py-4">
-        <section class="mb-5" aria-labelledby="group-1">
-            <h2 id="group-1" class="mb-3">Maps</h2>
+    <div class="search-panel" id="search-panel" hidden>
+      <label for="site-search">Search the showcase</label>
+      <input id="site-search" type="search" placeholder="Search maps, players, stories…">
+      <div id="search-results" aria-live="polite"></div>
+    </div>
+  </header>
+  <section class="hero" id="home" aria-label="Featured battlegrounds" aria-roledescription="carousel">
+    <div class="hero-art" id="hero-art"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="hero-kicker"><span class="signal"></span> FEATURED BATTLEGROUNDS</p>
+      <h1 id="hero-title">Welcome to<br>Battlegrounds</h1>
+      <p id="hero-description">Explore iconic maps, esports stories and the world of PUBG.</p>
+      <a class="hero-cta" id="hero-link" href="#maps">Explore maps <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-controls">
+      <div class="slide-progress" aria-label="Choose featured slide">
+        <button type="button" class="slide-dot selected" aria-label="Slide 1" aria-current="true"></button>
+        <button type="button" class="slide-dot" aria-label="Slide 2"></button>
+        <button type="button" class="slide-dot" aria-label="Slide 3"></button>
+      </div>
+      <span id="slide-count">01 / 03</span>
+      <button type="button" id="prev-slide" aria-label="Previous slide">←</button>
+      <button type="button" id="next-slide" aria-label="Next slide">→</button>
+      <button type="button" id="pause-slide" aria-label="Pause slideshow">Ⅱ</button>
+    </div>
+  </section>
+  <div class="section-bar"><span class="bar-line"></span> FIELD INTELLIGENCE <span class="bar-line"></span></div>
+<main id="content" class="content-wrap">
+        <section id="maps" class="collection" aria-labelledby="group-1">
+            <p class="eyebrow">GAME INFO / 01</p><h2 id="group-1">Maps</h2>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-erangel.webp" class="card-img-top" alt="PUBG Erangel map scenery">
+                        <img src="assets/images/pubg-erangel.webp" class="card-img-top" alt="PUBG Erangel map scenery">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Erangel</h4>
                             <p class="card-text">The classic island map features open grasslands, towns and the iconic military base.</p>
@@ -111,7 +76,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-miramar.webp" class="card-img-top" alt="PUBG Miramar map scenery">
+                        <img src="assets/images/pubg-miramar.webp" class="card-img-top" alt="PUBG Miramar map scenery">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Miramar</h4>
                             <p class="card-text">A desert battleground filled with rocky hills, winding roads and scattered settlements.</p>
@@ -121,7 +86,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-sanhok.webp" class="card-img-top" alt="PUBG Sanhok map scenery">
+                        <img src="assets/images/pubg-sanhok.webp" class="card-img-top" alt="PUBG Sanhok map scenery">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Sanhok</h4>
                             <p class="card-text">A compact tropical map with dense vegetation, rivers and close-knit ruins.</p>
@@ -131,12 +96,12 @@
                 </div>
             </div>
         </section>
-        <section class="mb-5" aria-labelledby="group-2">
-            <h2 id="group-2" class="mb-3">Players</h2>
+        <section id="players" class="collection" aria-labelledby="group-2">
+            <p class="eyebrow">ESPORTS / 02</p><h2 id="group-2">Players</h2>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-falak.webp" class="card-img-top player-photo" alt="4Thrives player FALAK Sher">
+                        <img src="assets/images/4t-falak.webp" class="card-img-top player-photo" alt="4Thrives player FALAK Sher">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">FALAK</h4>
                             <p class="card-text">Falak Sher, known as FALAK, is a Pakistani PUBG Mobile esports player with 4Thrives.</p>
@@ -146,7 +111,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-iq.webp" class="card-img-top player-photo" alt="4Thrives player Shayan Asad">
+                        <img src="assets/images/4t-iq.webp" class="card-img-top player-photo" alt="4Thrives player Shayan Asad">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">IQ</h4>
                             <p class="card-text">Shayan Asad plays as IQ and is known for his leadership on the 4Thrives squad.</p>
@@ -156,7 +121,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-huzaifa.webp" class="card-img-top player-photo" alt="4Thrives player Muhammad Huzaifa">
+                        <img src="assets/images/4t-huzaifa.webp" class="card-img-top player-photo" alt="4Thrives player Muhammad Huzaifa">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">HUZAIFA</h4>
                             <p class="card-text">Muhammad Huzaifa is a member of the 4Thrives PUBG Mobile roster.</p>
@@ -166,12 +131,12 @@
                 </div>
             </div>
         </section>
-        <section class="mb-5" aria-labelledby="group-3">
-            <h2 id="group-3" class="mb-3">Achievements</h2>
+        <section id="achievements" class="collection" aria-labelledby="group-3">
+            <p class="eyebrow">ESPORTS / 03</p><h2 id="group-3">Achievements</h2>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-pmgo-global.jpg" class="card-img-top" alt="4Thrives lifting the PMGO championship trophy">
+                        <img src="assets/images/4t-pmgo-global.jpg" class="card-img-top" alt="4Thrives lifting the PMGO championship trophy">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">PMGO Champions</h4>
                             <p class="card-text">4Thrives celebrated their PUBG Mobile Global Open 2026 Season 1 championship win.</p>
@@ -181,7 +146,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-south-asia.jpg" class="card-img-top" alt="4Thrives Walee standing beside the championship trophy">
+                        <img src="assets/images/4t-south-asia.jpg" class="card-img-top" alt="4Thrives Walee standing beside the championship trophy">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Championship Trophy</h4>
                             <p class="card-text">The squad poses beside the trophy during a PUBG Mobile championship celebration.</p>
@@ -191,7 +156,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="4t-champions.jpg" class="card-img-top" alt="4Thrives Walee celebrating on the championship stage">
+                        <img src="assets/images/4t-champions.jpg" class="card-img-top" alt="4Thrives Walee celebrating on the championship stage">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Champion Celebration</h4>
                             <p class="card-text">Confetti fills the stage as 4Thrives Walee celebrate their championship moment.</p>
@@ -201,12 +166,12 @@
                 </div>
             </div>
         </section>
-        <section class="mb-5" aria-labelledby="group-4">
-            <h2 id="group-4" class="mb-3">Weapons</h2>
+        <section id="skins" class="collection" aria-labelledby="group-4">
+            <p class="eyebrow">COLLECTION / 04</p><h2 id="group-4">Weapons</h2>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-glacier-m416.webp" class="card-img-top skin-art" alt="PUBG Mobile Glacier M416 skin">
+                        <img src="assets/images/pubg-glacier-m416.webp" class="card-img-top skin-art" alt="PUBG Mobile Glacier M416 skin">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Glacier M416</h4>
                             <p class="card-text">A PUBG Mobile cosmetic skin with an icy blue, crystal-inspired finish.</p>
@@ -216,7 +181,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-the-fool-m416.webp" class="card-img-top skin-art" alt="PUBG Mobile The Fool M416 skin">
+                        <img src="assets/images/pubg-the-fool-m416.webp" class="card-img-top skin-art" alt="PUBG Mobile The Fool M416 skin">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">The Fool M416</h4>
                             <p class="card-text">A bright purple cosmetic design featuring a distinctive grinning face.</p>
@@ -226,7 +191,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <section class="card h-100">
-                        <img src="pubg-glacier-akm.webp" class="card-img-top skin-art" alt="PUBG Mobile Glacier AKM skin">
+                        <img src="assets/images/pubg-glacier-akm.webp" class="card-img-top skin-art" alt="PUBG Mobile Glacier AKM skin">
                         <div class="card-body d-flex flex-column align-items-start">
                             <h4 class="card-title">Glacier AKM</h4>
                             <p class="card-text">A frosty blue cosmetic finish from the PUBG Mobile Glacier series.</p>
@@ -236,14 +201,14 @@
                 </div>
             </div>
         </section>
-        <section id="highlights" class="pubg-highlights mb-5" aria-labelledby="highlights-title">
+        <section id="highlights" class="collection pubg-highlights" aria-labelledby="highlights-title">
             <p class="highlight-kicker">PUBG BATTLEGROUNDS</p>
             <h2 id="highlights-title">More Battlegrounds</h2>
             <p class="highlight-intro">Explore three more PUBG maps, from snowy landscapes to futuristic cities.</p>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <article class="card h-100">
-                        <img src="pubg-vikendi.webp" class="card-img-top" alt="Snowy scenery on the PUBG Vikendi map">
+                        <img src="assets/images/pubg-vikendi.webp" class="card-img-top" alt="Snowy scenery on the PUBG Vikendi map">
                         <div class="card-body">
                             <h3 class="card-title">Vikendi</h3>
                             <p class="card-text">A snowy battleground with frozen terrain, mountain paths and settlements.</p>
@@ -253,7 +218,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <article class="card h-100">
-                        <img src="pubg-deston.webp" class="card-img-top" alt="PUBG Deston map scenery">
+                        <img src="assets/images/pubg-deston.webp" class="card-img-top" alt="PUBG Deston map scenery">
                         <div class="card-body">
                             <h3 class="card-title">Deston</h3>
                             <p class="card-text">A varied map featuring tall city buildings, open wetlands and industrial areas.</p>
@@ -263,7 +228,7 @@
                 </div>
                 <div class="col-12 col-md-4">
                     <article class="card h-100">
-                        <img src="pubg-taego.webp" class="card-img-top" alt="PUBG Taego map scenery">
+                        <img src="assets/images/pubg-taego.webp" class="card-img-top" alt="PUBG Taego map scenery">
                         <div class="card-body">
                             <h3 class="card-title">Taego</h3>
                             <p class="card-text">A South Korean inspired map with rural villages, fields and mountain roads.</p>
@@ -274,20 +239,10 @@
             </div>
         </section>
     </main>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-        crossorigin="anonymous"></script>
+  <footer class="site-footer">
+    <div><strong>PUBG SHOWCASE</strong><p>Community showcase · Unofficial fan project</p></div>
+    <a href="https://pubg.com/en/main" target="_blank" rel="noopener">Official PUBG site ↗</a>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
