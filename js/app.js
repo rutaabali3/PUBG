@@ -1,6 +1,6 @@
 (() => {
   const slides = [
-    { title: ["Welcome to", "Battlegrounds"], description: "Explore iconic maps, esports stories and the world of PUBG.", image: "assets/images/banner.png", link: "#maps", action: "Explore maps" },
+    { title: ["Welcome to", "Battlegrounds"], description: "Explore iconic maps, esports stories and the world of PUBG.", image: "assets/images/banner-hero.webp", link: "#maps", action: "Explore maps" },
     { title: ["Discover", "Erangel"], description: "Explore the classic island battleground and its open landscapes.", image: "assets/images/pubg-erangel.webp", link: "#maps", action: "View maps" },
     { title: ["Esports", "Spotlight"], description: "Meet the players and revisit the championship moments of 4Thrives.", image: "assets/images/4t-champions.jpg", link: "#players", action: "Meet the players" }
   ];
@@ -81,8 +81,18 @@
   const cards = [...document.querySelectorAll("main .card")].map(card => ({
     title: card.querySelector(".card-title").textContent.trim(),
     text: card.querySelector(".card-text").textContent.trim(),
-    section: card.closest(".collection").id
+    href: card.querySelector(".btn-solid").getAttribute("href")
   }));
+  document.querySelectorAll(".update-card").forEach(card => {
+    const href = card.getAttribute("href");
+    if (!cards.some(item => item.href === href)) {
+      cards.push({
+        title: card.querySelector("h3").textContent.trim(),
+        text: card.querySelector("p").textContent.trim(),
+        href
+      });
+    }
+  });
   function closeSearch() {
     panel.hidden = true;
     searchToggle.setAttribute("aria-expanded", "false");
@@ -102,7 +112,7 @@
     if (!matches.length) { const p = document.createElement("p"); p.textContent = "No matching entries."; results.append(p); }
     matches.forEach(card => {
       const link = document.createElement("a");
-      link.href = "#" + card.section;
+      link.href = card.href;
       link.textContent = card.title;
       link.addEventListener("click", closeSearch);
       results.append(link);

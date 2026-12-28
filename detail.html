@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111315">
+  <title>Entry | PUBG Showcase</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/details.css">
+  <script src="js/entries.js" defer></script>
+  <script src="js/details.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="PUBG Showcase home">
+      <img src="assets/images/logo.png" alt="" width="48" height="48">
+      <span>SHOWCASE<small>BATTLEGROUNDS</small></span>
+    </a>
+    <nav class="detail-nav" aria-label="Main navigation">
+      <a href="index.html#maps">Maps</a>
+      <a href="index.html#players">Esports</a>
+      <a href="index.html#skins">Collection</a>
+    </nav>
+    <div class="header-actions"><a class="play-link" href="index.html#content">All cards ↗</a></div>
+  </header>
+  <main class="detail-shell" id="detail-main">
+    <div id="entry-content"></div>
+  </main>
+  <dialog id="image-viewer" class="image-viewer" aria-label="Image gallery viewer">
+    <button type="button" class="viewer-close" aria-label="Close image viewer">×</button>
+    <img id="viewer-image" alt="">
+    <div class="viewer-controls">
+      <button type="button" id="viewer-prev" aria-label="Previous image">←</button>
+      <p id="viewer-caption" aria-live="polite"></p>
+      <button type="button" id="viewer-next" aria-label="Next image">→</button>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div><strong>PUBG SHOWCASE</strong><p>Community showcase · Unofficial fan project</p></div>
+    <a href="index.html#content">Browse all cards ↑</a>
+  </footer>
+</body>
+</html>
