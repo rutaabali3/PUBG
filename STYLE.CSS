@@ -1,0 +1,102 @@
+.navbar-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.carousel-banner {
+    min-height: clamp(320px, 40vw, 600px);
+    color: #fff;
+    background-color: #243242;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("banner.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.btn-solid.theme-primary {
+    display: inline-block;
+    margin-top: auto;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    background: #0d6efd;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-solid.theme-primary:hover,
+.btn-solid.theme-primary:focus-visible {
+    background: #0b5ed7;
+    color: white;
+}
+
+main .card {
+    max-width: 320px;
+    margin-inline: auto;
+}
+
+.feature-heading {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.discover-slide p {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.card-img-top.player-photo {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.card-img-top.skin-art {
+    aspect-ratio: 2 / 1;
+    object-fit: contain;
+    background: linear-gradient(135deg, #e6edf5, #b9c9dc);
+}
+
+.pubg-highlights {
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border-radius: 1rem;
+    background: #182330;
+    color: #fff;
+}
+
+.highlight-kicker {
+    color: #ffcb52;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.pubg-highlights h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+}
+
+.highlight-intro {
+    color: #d3dce8;
+    margin-bottom: 1.75rem;
+}
+
+.pubg-highlights .card {
+    color: #17212b;
+    overflow: hidden;
+}
